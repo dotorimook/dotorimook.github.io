@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.threecatslabs.orgel",
+      "sha256_cert_fingerprints": [
+        "4E:55:68:F0:57:28:4A:48:8E:B8:E7:60:EC:32:B7:82:6A:AB:F3:D6:17:39:60:E8:93:46:A2:BC:5E:AD:F2:15"
+      ]
+    }
+  }
+]
