@@ -1,1 +1,0 @@
-import{I as e,J as c,W as n,Y as o,_ as i,k as a,r,s,t}from"./more-CjhCe3vZ.js";a(`gift`);var l=c();i({root:document.querySelector(`#app`),platform:l,store:e(l),sound:o(),openStage:e=>n({start:e}),screens:{receive:s,reply:r},sheets:{more:t},first:e=>[{screen:`receive`,data:e===null?null:{code:e}}]}),document.documentElement.dataset.entry=`gift`;
